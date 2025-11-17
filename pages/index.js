@@ -145,6 +145,10 @@ see the source: https://github.com/hackclub/hackfoundation.org
 
   const publicFilings = [
     {
+      year: 2024,
+      link: '/Hack Club FY24 990 - Public.pdf'
+    },
+    {
       year: 2023,
       link: 'https://projects.propublica.org/nonprofits/organizations/812908499/202423209349312247/full'
     },
